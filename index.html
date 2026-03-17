@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Muhammad Setiawan | Tech Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+theme:{
+extend:{
+colors:{
+darkgreen:"#052e2b",
+midgreen:"#065f46",
+lightgreen:"#34d399"
+}
+}
+}
+}
+</script>
+
+<style>
+
+.fade-up{
+opacity:0;
+transform:translateY(30px);
+transition:all 0.8s ease;
+}
+
+.fade-up.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+<body class="bg-darkgreen text-white">
+
+<!-- NAVBAR -->
+
+<nav class="bg-midgreen fixed w-full shadow">
+
+<div class="max-w-6xl mx-auto px-6 py-4 flex justify-between">
+
+<h1 class="font-bold text-xl text-lightgreen">
+Muhammad Setiawan
+</h1>
+
+<div class="space-x-6">
+
+<a href="#about" class="hover:text-lightgreen">About</a>
+<a href="#skills" class="hover:text-lightgreen">Skills</a>
+<a href="#projects" class="hover:text-lightgreen">Projects</a>
+<a href="#contact" class="hover:text-lightgreen">Contact</a>
+
+<button onclick="switchLang()" 
+class="bg-lightgreen text-darkgreen px-3 py-1 rounded">
+EN / ID
+</button>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="pt-32 pb-20">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center px-6">
+
+<div class="fade-up">
+
+<h1 class="text-5xl font-bold text-lightgreen mb-4">
+Muhammad Setiawan
+</h1>
+
+<p id="heroText" class="text-gray-300 mb-6">
+
+Profesional yang berpengalaman dalam Software Engineering,
+pengembangan website, analisis data, serta pengolahan data
+untuk mendukung keputusan bisnis.
+
+</p>
+
+<a href="#projects"
+class="bg-lightgreen text-darkgreen px-6 py-3 rounded-lg font-semibold">
+Lihat Project
+</a>
+
+</div>
+
+<div class="flex justify-center fade-up">
+
+<img src="image0.jpeg"
+class="w-64 h-64 rounded-full border-4 border-lightgreen shadow-xl object-cover">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="bg-midgreen py-20">
+
+<div class="max-w-4xl mx-auto text-center px-6 fade-up">
+
+<h2 id="aboutTitle" class="text-3xl font-bold text-lightgreen mb-6">
+Tentang Saya
+</h2>
+
+<p id="aboutText" class="text-gray-200">
+
+Saya adalah lulusan Universitas Islam International
+Darullughah Wadda'wah program studi Komunikasi dan
+Penyiaran Islam dengan IPK 3.21. Memiliki pengalaman
+sebagai Data Entry dan Data Analyst di sektor properti
+serta retail.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills" class="py-20">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 id="skillsTitle" 
+class="text-3xl font-bold text-lightgreen text-center mb-12 fade-up">
+Keahlian Profesional
+</h2>
+
+<div class="grid md:grid-cols-3 gap-6 text-center">
+
+<div class="bg-midgreen p-6 rounded-xl shadow fade-up">
+Software Engineering Expert
+</div>
+
+<div class="bg-midgreen p-6 rounded-xl shadow fade-up">
+Website Developer Expert
+</div>
+
+<div class="bg-midgreen p-6 rounded-xl shadow fade-up">
+Data Analyst
+</div>
+
+<div class="bg-midgreen p-6 rounded-xl shadow fade-up">
+Data Entry Specialist
+</div>
+
+<div class="bg-midgreen p-6 rounded-xl shadow fade-up">
+Arabic ↔ Indonesian Translator
+</div>
+
+<div class="bg-midgreen p-6 rounded-xl shadow fade-up">
+Database & Reporting
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WORK EXPERIENCE-->
+ <section id="experience" class="py-20 bg-midgreen">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 id="expTitle"
+class="text-3xl font-bold text-lightgreen text-center mb-12">
+Pengalaman Kerja
+</h2>
+
+<div class="space-y-8">
+
+<!-- JOB 1 -->
+
+<div class="bg-darkgreen p-6 rounded-xl shadow">
+
+<h3 class="text-xl font-semibold">
+Data Entry & Data Analyst
+</h3>
+
+<p class="text-lightgreen">
+PT Darma Persada Utama — Sektor Properti (2023-NOW)
+</p>
+
+<p id="job1desc" class="text-gray-300 mt-3">
+
+Melakukan pengolahan data properti, input database,
+serta analisis data untuk membantu laporan bisnis
+dan pengambilan keputusan perusahaan.
+
+</p>
+
+</div>
+
+<!-- JOB 2 -->
+
+<div class="bg-darkgreen p-6 rounded-xl shadow">
+
+<h3 class="text-xl font-semibold">
+Data Entry & Data Analyst
+</h3>
+
+<p class="text-lightgreen">
+Toko Sembako Makmur Indah (2020-2023)
+</p>
+
+<p id="job2desc" class="text-gray-300 mt-3">
+
+Mengelola data penjualan, stok barang,
+serta membuat laporan sederhana
+untuk mendukung operasional bisnis retail.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects" class="py-20 bg-midgreen">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 class="text-3xl font-bold text-lightgreen text-center mb-12 fade-up">
+Projects
+</h2>
+
+<div class="grid md:grid-cols-2 gap-10">
+
+<!-- CALCULATOR -->
+
+<div class="bg-darkgreen p-6 rounded-xl shadow fade-up">
+
+<h3 class="text-xl mb-4">Calculator</h3>
+
+<input id="display" class="w-full p-2 text-black rounded mb-3">
+
+<div class="grid grid-cols-4 gap-2">
+
+<button onclick="add('7')" class="bg-lightgreen text-black p-2">7</button>
+<button onclick="add('8')" class="bg-lightgreen text-black p-2">8</button>
+<button onclick="add('9')" class="bg-lightgreen text-black p-2">9</button>
+<button onclick="add('/')" class="bg-gray-300 p-2">÷</button>
+
+<button onclick="add('4')" class="bg-lightgreen text-black p-2">4</button>
+<button onclick="add('5')" class="bg-lightgreen text-black p-2">5</button>
+<button onclick="add('6')" class="bg-lightgreen text-black p-2">6</button>
+<button onclick="add('*')" class="bg-gray-300 p-2">×</button>
+
+<button onclick="add('1')" class="bg-lightgreen text-black p-2">1</button>
+<button onclick="add('2')" class="bg-lightgreen text-black p-2">2</button>
+<button onclick="add('3')" class="bg-lightgreen text-black p-2">3</button>
+<button onclick="add('-')" class="bg-gray-300 p-2">−</button>
+
+<button onclick="add('0')" class="bg-lightgreen text-black p-2">0</button>
+<button onclick="clearCalc()" class="bg-red-400 p-2">C</button>
+<button onclick="calc()" class="bg-yellow-300 p-2">=</button>
+<button onclick="add('+')" class="bg-gray-300 p-2">+</button>
+
+</div>
+
+</div>
+
+<!-- TIC TAC TOE -->
+
+<div class="bg-darkgreen p-6 rounded-xl shadow fade-up">
+
+<h3 class="text-xl mb-4">Tic Tac Toe</h3>
+
+<div id="board" class="grid grid-cols-3 gap-2"></div>
+
+<button onclick="resetGame()"
+class="mt-4 bg-lightgreen text-darkgreen px-4 py-2 rounded">
+Reset
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="py-20 text-center">
+
+<h2 class="text-3xl font-bold text-lightgreen mb-6">
+Contact
+</h2>
+
+<p>Email : muhammadsetiawan88@icloud.com</p>
+<p>+62 877 6314 9123</p>
+
+<a href="https://www.linkedin.com/in/muhammad-setiawan-29b7a6371/"
+target="_blank"
+class="text-lightgreen hover:underline">
+LinkedIn Profile
+</a>
+
+<p class="mt-4 text-gray-400">
+© 2026 Muhammad Setiawan
+</p>
+
+</section>
+
+
+<script>
+
+/* Animation */
+
+const elements=document.querySelectorAll(".fade-up")
+
+function show(){
+elements.forEach(el=>{
+if(el.getBoundingClientRect().top < window.innerHeight-100){
+el.classList.add("show")
+}
+})
+}
+
+window.addEventListener("scroll",show)
+show()
+
+/* Calculator */
+
+function add(v){
+display.value+=v
+}
+
+function clearCalc(){
+display.value=""
+}
+
+function calc(){
+display.value=eval(display.value)
+}
+
+/* Tic Tac Toe */
+
+let board=document.getElementById("board")
+let cells=[]
+let turn="X"
+
+for(let i=0;i<9;i++){
+
+let cell=document.createElement("div")
+
+cell.className="bg-lightgreen text-darkgreen text-2xl font-bold flex items-center justify-center h-20 cursor-pointer"
+
+cell.onclick=function(){
+
+if(cell.innerText==""){
+cell.innerText=turn
+turn=turn=="X"?"O":"X"
+}
+
+}
+
+board.appendChild(cell)
+cells.push(cell)
+
+}
+
+function resetGame(){
+cells.forEach(c=>c.innerText="")
+turn="X"
+}
+
+/* Language */
+
+let lang="id"
+
+function switchLang(){
+
+if(lang=="id"){
+
+heroText.innerText =
+"Professional experienced in Software Engineering, web development, data analysis and data processing."
+
+aboutTitle.innerText="About Me"
+
+aboutText.innerText =
+"I am a graduate of Darullughah Wadda'wah International Islamic University with a GPA of 3.21 and work experience as Data Entry and Data Analyst in property and retail sectors."
+
+skillsTitle.innerText="Professional Skills"
+
+expTitle.innerText="Work Experience"
+
+job1desc.innerText =
+"Responsible for property data entry, database management and data analysis to support business reporting and decision making."
+
+job2desc.innerText =
+"Managed sales data, inventory records and created reports to support retail business operations."
+
+lang="en"
+
+}else{
+
+location.reload()
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
+```
